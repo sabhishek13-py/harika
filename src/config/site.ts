@@ -107,23 +107,6 @@ export const config = {
     ],
   },
 
-  /* ----------------------------------------------------------- the little things */
-  keepsakes: {
-    title: 'the little things',
-    subtitle: 'in no particular order',
-    /** Scattered paper notes. Order doesn't matter — the layout scatters them. */
-    notes: [
-      'this was actually so stupid 😭',
-      'one of my favourite days',
-      'why were we like this',
-      "you'll never let me forget this",
-      'core memory',
-      'we really survived this',
-      'this one means a lot',
-      'look at us 😭',
-    ],
-  },
-
   /* -------------------------------------------------- hidden little things */
   hiddenNotes: [
     {

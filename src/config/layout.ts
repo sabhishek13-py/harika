@@ -15,7 +15,6 @@ export const layout = [
   { id: 'playful', length: 4.5 },
   { id: 'note-2', length: 2.6 },
   { id: 'baddays', length: 5.5 },
-  { id: 'keepsakes', length: 5 },
   { id: 'void', length: 6 },
   { id: 'proud', length: 5.5 },
   { id: 'note-3', length: 2.6 },

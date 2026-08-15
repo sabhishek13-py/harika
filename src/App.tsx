@@ -11,7 +11,6 @@ import { NoteBreak } from './components/chapters/NoteBreak'
 import { Believed } from './components/chapters/Believed'
 import { Playful } from './components/chapters/Playful'
 import { BadDays } from './components/chapters/BadDays'
-import { Keepsakes } from './components/chapters/Keepsakes'
 import { Void } from './components/chapters/Void'
 import { Proud } from './components/chapters/Proud'
 import { Family } from './components/chapters/Family'
@@ -48,7 +47,6 @@ export default function App() {
         <Playful />
         <NoteBreak index={1} id="note-2" />
         <BadDays />
-        <Keepsakes />
         <Void />
         <Proud />
         <NoteBreak index={2} id="note-3" />
